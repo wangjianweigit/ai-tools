@@ -431,7 +431,7 @@ A: 运行 `./test-auto-package.sh` 可以预览打包配置，不会实际生成
 ## 📮 联系方式
 
 如有问题或建议，请通过以下方式联系：
-- 邮件：wangjianweigit@users.noreply.github.com
+- 邮件：jacking0903@gmail.com
 - GitHub: wangjianweigit
 
 ---
